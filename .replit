@@ -1,0 +1,19 @@
+# Replit configuration for Root Funeral
+run = "echo 'Welcome to Root Funeral'"
+language = "nodejs"
+
+[nix]
+channel = "stable-24_05"
+
+[env]
+NODE_ENV = "development"
+
+[packager]
+language = "nodejs"
+
+[languages.javascript]
+pattern = "**/*.js"
+syntax = "javascript"
+
+[unitTest]
+language = "nodejs"
